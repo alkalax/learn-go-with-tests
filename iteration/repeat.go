@@ -6,7 +6,7 @@ import "strings"
 // and returns a string of the character repeated specified number of times
 func Repeat(character string, repeat int) string {
 	var repeated strings.Builder
-	for i := 0; i < repeat; i++ {
+	for range repeat {
 		repeated.WriteString(character)
 	}
 
